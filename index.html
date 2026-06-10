@@ -1,0 +1,1219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pittsburgh Roof Repair | 24/7 Emergency Service | Free Estimates</title>
+<meta name="description" content="Pittsburgh's trusted roof repair specialists. 24/7 emergency service, shingle, slate, flat & metal roofing. Free inspection. Call (412) 555-0100.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d1b2a;
+    --red: #c0392b;
+    --red-dark: #96281b;
+    --orange: #e67e22;
+    --gold: #f0a500;
+    --light: #f5f7fa;
+    --white: #ffffff;
+    --gray: #64748b;
+    --gray-light: #e8ecf1;
+    --text: #1a2332;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: 0.02em;
+  }
+
+  /* ── TOP BAR ── */
+  .topbar {
+    background: var(--navy);
+    color: rgba(255,255,255,0.8);
+    font-size: 13px;
+    padding: 8px 0;
+  }
+  .topbar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .topbar a { color: var(--gold); text-decoration: none; font-weight: 600; }
+  .topbar span { margin: 0 10px; opacity: 0.4; }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--white);
+    border-bottom: 3px solid var(--red);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.1);
+  }
+  .header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    height: 72px;
+  }
+  .logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+  }
+  .logo span { color: var(--red); }
+  nav { display: flex; gap: 24px; align-items: center; }
+  nav a {
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--navy);
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: color .2s;
+  }
+  nav a:hover { color: var(--red); }
+  .header-cta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+  }
+  .header-phone {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--red);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+  }
+  .btn-primary {
+    background: var(--red);
+    color: var(--white);
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 11px 22px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background .2s, transform .15s;
+  }
+  .btn-primary:hover { background: var(--red-dark); transform: translateY(-1px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 12px 26px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background .2s, color .2s;
+  }
+  .btn-outline:hover { background: var(--white); color: var(--navy); }
+  .btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 16px 34px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background .2s, transform .15s;
+  }
+  .btn-gold:hover { background: #d4940a; transform: translateY(-2px); }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--navy);
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center top;
+    filter: brightness(0.28);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 60px;
+    align-items: center;
+    width: 100%;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: var(--red);
+    color: var(--white);
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    color: var(--white);
+    margin-bottom: 18px;
+    line-height: 1.05;
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero p {
+    color: rgba(255,255,255,0.82);
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 32px;
+    max-width: 540px;
+  }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero-trust {
+    display: flex;
+    gap: 28px;
+    margin-top: 36px;
+    flex-wrap: wrap;
+  }
+  .trust-item {
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .trust-item::before {
+    content: '✓';
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  /* ── HERO FORM ── */
+  .hero-form {
+    background: var(--white);
+    padding: 30px 28px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.4);
+  }
+  .hero-form h3 {
+    font-size: 22px;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .hero-form p {
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 20px;
+  }
+  .form-group { margin-bottom: 14px; }
+  .form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--navy);
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    margin-bottom: 5px;
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #d0d7e2;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 14px;
+    color: var(--text);
+    outline: none;
+    transition: border-color .2s;
+    background: var(--white);
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus { border-color: var(--red); }
+  .form-group textarea { height: 80px; resize: none; }
+  .form-submit { width: 100%; padding: 14px; font-size: 17px; }
+  .form-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--gray);
+    margin-top: 10px;
+  }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--red);
+    padding: 0;
+  }
+  .stats-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .stat-item {
+    padding: 22px 20px;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.2);
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-num {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1;
+    display: block;
+  }
+  .stat-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.8);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 4px;
+  }
+
+  /* ── SECTION COMMONS ── */
+  section { padding: 70px 0; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+  .section-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--red);
+    display: block;
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--navy);
+    margin-bottom: 16px;
+  }
+  .section-sub {
+    font-size: 16px;
+    color: var(--gray);
+    max-width: 600px;
+    line-height: 1.7;
+  }
+  .section-header { margin-bottom: 48px; }
+  .section-header.center { text-align: center; }
+  .section-header.center .section-sub { margin: 0 auto; }
+
+  /* ── WHY US ── */
+  .why-us { background: var(--light); }
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .why-card {
+    background: var(--white);
+    padding: 32px 28px;
+    border-top: 4px solid var(--red);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .why-icon {
+    width: 52px;
+    height: 52px;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    font-size: 24px;
+  }
+  .why-card h3 { font-size: 20px; color: var(--navy); margin-bottom: 10px; }
+  .why-card p { font-size: 14px; color: var(--gray); line-height: 1.7; }
+
+  /* ── SERVICES ── */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .service-card {
+    border: 1.5px solid var(--gray-light);
+    padding: 28px 24px;
+    transition: border-color .2s, box-shadow .2s, transform .2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--red);
+    transform: scaleX(0);
+    transition: transform .25s;
+    transform-origin: left;
+  }
+  .service-card:hover { border-color: transparent; box-shadow: 0 6px 24px rgba(0,0,0,0.1); transform: translateY(-3px); }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-num {
+    font-family: 'Oswald', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--gray-light);
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+  .service-card h3 { font-size: 20px; color: var(--navy); margin-bottom: 10px; }
+  .service-card p { font-size: 14px; color: var(--gray); line-height: 1.7; margin-bottom: 16px; }
+  .service-link {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--red);
+    text-decoration: none;
+  }
+  .service-link::after { content: ' →'; }
+
+  /* ── EMERGENCY BAND ── */
+  .emergency-band {
+    background: var(--navy);
+    padding: 50px 0;
+  }
+  .emergency-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  .emergency-text span {
+    font-family: 'Oswald', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .emergency-text h2 { font-size: 34px; color: var(--white); }
+  .emergency-text p { color: rgba(255,255,255,0.7); margin-top: 8px; font-size: 15px; }
+  .emergency-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+
+  /* ── PROCESS ── */
+  .process { background: var(--light); }
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    position: relative;
+  }
+  .process-steps::before {
+    content: '';
+    position: absolute;
+    top: 40px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: var(--gray-light);
+    z-index: 0;
+  }
+  .process-step {
+    text-align: center;
+    padding: 0 12px;
+    position: relative;
+    z-index: 1;
+  }
+  .step-num {
+    width: 64px;
+    height: 64px;
+    background: var(--red);
+    color: var(--white);
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    border: 4px solid var(--white);
+    box-shadow: 0 2px 12px rgba(192,57,43,0.3);
+  }
+  .process-step h4 { font-size: 16px; color: var(--navy); margin-bottom: 8px; }
+  .process-step p { font-size: 13px; color: var(--gray); line-height: 1.6; }
+
+  /* ── AREAS ── */
+  .areas-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .area-tag {
+    background: var(--light);
+    border: 1.5px solid var(--gray-light);
+    text-align: center;
+    padding: 12px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    transition: background .2s, border-color .2s, color .2s;
+    cursor: default;
+  }
+  .area-tag:hover { background: var(--red); border-color: var(--red); color: var(--white); }
+
+  /* ── REVIEWS ── */
+  .reviews { background: var(--light); }
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .review-card {
+    background: var(--white);
+    padding: 28px 26px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .stars { color: var(--gold); font-size: 18px; margin-bottom: 14px; letter-spacing: 2px; }
+  .review-text { font-size: 15px; color: var(--text); line-height: 1.7; margin-bottom: 18px; font-style: italic; }
+  .review-author { display: flex; align-items: center; gap: 12px; }
+  .review-avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-family: 'Oswald', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .review-name { font-weight: 600; font-size: 14px; color: var(--navy); }
+  .review-loc { font-size: 12px; color: var(--gray); margin-top: 2px; }
+
+  /* ── FAQ ── */
+  .faq-list { max-width: 800px; margin: 0 auto; }
+  .faq-item {
+    border-bottom: 1.5px solid var(--gray-light);
+  }
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    padding: 20px 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--navy);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: 0.03em;
+  }
+  .faq-arrow {
+    font-size: 20px;
+    color: var(--red);
+    flex-shrink: 0;
+    transition: transform .25s;
+  }
+  .faq-item.open .faq-arrow { transform: rotate(45deg); }
+  .faq-a {
+    font-size: 15px;
+    color: var(--gray);
+    line-height: 1.75;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .35s ease, padding-bottom .25s;
+  }
+  .faq-item.open .faq-a { max-height: 200px; padding-bottom: 20px; }
+
+  /* ── CTA SECTION ── */
+  .cta-section {
+    background: linear-gradient(135deg, var(--navy) 0%, #1a2e45 100%);
+    padding: 70px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    border: 60px solid rgba(240,165,0,0.08);
+    border-radius: 50%;
+  }
+  .cta-section::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -40px;
+    width: 200px; height: 200px;
+    border: 50px solid rgba(192,57,43,0.1);
+    border-radius: 50%;
+  }
+  .cta-section h2 { font-size: 42px; color: var(--white); margin-bottom: 14px; }
+  .cta-section p { color: rgba(255,255,255,0.75); font-size: 17px; margin-bottom: 36px; }
+  .cta-phone {
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--gold);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 28px;
+    letter-spacing: 0.03em;
+    transition: opacity .2s;
+  }
+  .cta-phone:hover { opacity: 0.85; }
+  .cta-badges {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 36px;
+  }
+  .cta-badge { text-align: center; color: rgba(255,255,255,0.7); font-size: 13px; }
+  .cta-badge strong { display: block; color: var(--white); font-size: 15px; margin-bottom: 2px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #081018;
+    padding: 54px 0 24px;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 48px;
+  }
+  .footer-logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--white);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 14px;
+  }
+  .footer-logo span { color: var(--red); }
+  .footer-desc { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; margin-bottom: 20px; }
+  .footer-contact a {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 10px;
+    transition: color .2s;
+  }
+  .footer-contact a:hover { color: var(--gold); }
+  .footer-col h4 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--red);
+    display: inline-block;
+  }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 9px; }
+  .footer-links a {
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color .2s;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-hours p { font-size: 14px; color: rgba(255,255,255,0.5); margin-bottom: 6px; }
+  .emergency-note {
+    background: var(--red);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    margin-top: 12px;
+    display: inline-block;
+    letter-spacing: 0.06em;
+  }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.35); }
+  .footer-bottom a { color: rgba(255,255,255,0.35); text-decoration: none; }
+  .footer-bottom a:hover { color: var(--white); }
+
+  /* ── FLOATING PHONE ── */
+  .float-phone {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: var(--red);
+    color: var(--white);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(192,57,43,0.5);
+    z-index: 200;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 4px 20px rgba(192,57,43,0.5); }
+    50% { box-shadow: 0 4px 30px rgba(192,57,43,0.8), 0 0 0 12px rgba(192,57,43,0.1); }
+  }
+
+  /* ── ANIMATIONS ── */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .55s ease, transform .55s ease;
+  }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero-content { grid-template-columns: 1fr; }
+    .hero-form { display: none; }
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    .why-grid { grid-template-columns: 1fr 1fr; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .process-steps { grid-template-columns: 1fr 1fr; }
+    .process-steps::before { display: none; }
+    .areas-grid { grid-template-columns: repeat(3, 1fr); }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    nav { display: none; }
+  }
+  @media (max-width: 600px) {
+    .why-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr; }
+    .areas-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr; }
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    .cta-phone { font-size: 34px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div>📍 Serving Pittsburgh, PA & Allegheny County <span>|</span> Licensed & Insured</div>
+    <div>📞 <a href="tel:4125550100">(412) 555-0100</a> <span>|</span> 24/7 Emergency Service Available</div>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo">THE ROOF REPAIR <span>PITTSBURGH</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">Our Process</a>
+      <a href="#areas">Service Areas</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:4125550100" class="header-phone">📞 (412) 555-0100</a>
+      <a href="#contact" class="btn-primary">Free Estimate</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div>
+      <span class="hero-badge">Pittsburgh's #1 Roofing Specialists</span>
+      <h1>Expert Roof Repair in <span>Pittsburgh, PA</span></h1>
+      <p>Licensed, certified, and dependable. From storm damage to full replacements — our local team protects your home with quality workmanship and honest pricing.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-gold">Get Free Estimate</a>
+        <a href="tel:4125550100" class="btn-outline">📞 Call 24/7</a>
+      </div>
+      <div class="hero-trust">
+        <span class="trust-item">Free Estimates in 48hrs</span>
+        <span class="trust-item">1-Year Workmanship Warranty</span>
+        <span class="trust-item">25+ Years Local Experience</span>
+        <span class="trust-item">Licensed & Fully Insured</span>
+      </div>
+    </div>
+    <!-- Inline form (desktop) -->
+    <div class="hero-form" id="contact">
+      <h3>Request Free Estimate</h3>
+      <p>We'll call you within 2 hours — no pressure, no obligation.</p>
+      <div class="form-group">
+        <label>Full Name *</label>
+        <input type="text" placeholder="John Smith">
+      </div>
+      <div class="form-group">
+        <label>Phone Number *</label>
+        <input type="tel" placeholder="(412) 000-0000">
+      </div>
+      <div class="form-group">
+        <label>Service Needed</label>
+        <select>
+          <option>Roof Repair</option>
+          <option>Emergency Repair</option>
+          <option>Roof Inspection</option>
+          <option>Roof Replacement</option>
+          <option>Storm Damage</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Describe the Issue</label>
+        <textarea placeholder="Brief description of the problem..."></textarea>
+      </div>
+      <button class="btn-gold form-submit">Send My Request →</button>
+      <p class="form-note">🔒 No spam. We respect your privacy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Bar -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <span class="stat-num">25+</span>
+      <div class="stat-label">Years Serving Pittsburgh</div>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">4,800+</span>
+      <div class="stat-label">Roofs Repaired</div>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">4.9★</span>
+      <div class="stat-label">Average Review Score</div>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">24/7</span>
+      <div class="stat-label">Emergency Response</div>
+    </div>
+  </div>
+</div>
+
+<!-- Why Us -->
+<section class="why-us">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-label">Why Choose Us</span>
+      <h2 class="section-title">Pittsburgh's Trusted Roof Repair Experts</h2>
+      <p class="section-sub">As a locally owned company, we understand the unique challenges Pittsburgh's weather creates — from brutal winter ice dams to summer storm damage.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up">
+        <div class="why-icon">🏅</div>
+        <h3>Licensed & Certified</h3>
+        <p>Fully insured contractors holding all state and local certifications. Every job meets Pennsylvania building code standards.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon">⚡</div>
+        <h3>Fast Response</h3>
+        <p>24/7 availability for emergencies. Free estimates provided within 48 hours. We show up when it matters most.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon">📍</div>
+        <h3>True Local Experts</h3>
+        <p>Deep knowledge of Pittsburgh's neighborhoods, building codes, freeze-thaw cycles, and climate-specific roofing challenges.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Comprehensive Roofing Services</h2>
+      <p class="section-sub">From minor leaks to full replacements — we handle every roofing challenge with precision and care.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-num">01</div>
+        <h3>Residential Roof Repair</h3>
+        <p>Complete repair services for leaks, missing shingles, damaged flashing, and general wear and tear on Pittsburgh homes.</p>
+        <a href="#contact" class="service-link">Get Estimate</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">02</div>
+        <h3>Emergency Roof Repair</h3>
+        <p>24/7 immediate response for severe leaks, storm damage, and structural failures. We stop damage from spreading fast.</p>
+        <a href="#contact" class="service-link">Get Estimate</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">03</div>
+        <h3>Roof Leak Detection & Repair</h3>
+        <p>Advanced leak detection methods paired with fast, effective repairs to prevent interior water damage and mold growth.</p>
+        <a href="#contact" class="service-link">Get Estimate</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">04</div>
+        <h3>Storm Damage Restoration</h3>
+        <p>Wind, hail, and fallen tree damage restored to pre-storm condition. We assist with insurance documentation too.</p>
+        <a href="#contact" class="service-link">Get Estimate</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">05</div>
+        <h3>Roof Inspection</h3>
+        <p>Comprehensive evaluations with detailed photo documentation and written reports. Ideal before buying or selling a home.</p>
+        <a href="#contact" class="service-link">Get Estimate</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">06</div>
+        <h3>Full Roof Replacement</h3>
+        <p>Complete removal and installation when repairs are no longer cost-effective. Quality materials, expert installation.</p>
+        <a href="#contact" class="service-link">Get Estimate</a>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:32px;font-size:15px;color:var(--gray)">
+      Also specializing in: &nbsp;
+      <strong>Slate Roofs</strong> &nbsp;·&nbsp;
+      <strong>Shingle Roofs</strong> &nbsp;·&nbsp;
+      <strong>Tile Roofs</strong> &nbsp;·&nbsp;
+      <strong>Metal Roofing</strong> &nbsp;·&nbsp;
+      <strong>Flat Roofs</strong> &nbsp;·&nbsp;
+      <strong>Commercial Roofing</strong>
+    </p>
+  </div>
+</section>
+
+<!-- Emergency Band -->
+<div class="emergency-band">
+  <div class="emergency-inner">
+    <div class="emergency-text">
+      <span>🚨 Available Around the Clock</span>
+      <h2>24/7 Emergency Roof Repair</h2>
+      <p>Roof emergencies don't wait. We respond immediately to prevent further damage to your home.</p>
+    </div>
+    <div class="emergency-btns">
+      <a href="tel:4125550100" class="btn-gold">📞 Call (412) 555-0100</a>
+      <a href="#contact" class="btn-outline">Request Urgent Help</a>
+    </div>
+  </div>
+</div>
+
+<!-- Process -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-title">Our Simple 5-Step Process</h2>
+      <p class="section-sub">Transparent and professional from the first call to final cleanup.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step fade-up">
+        <div class="step-num">01</div>
+        <h4>Free Inspection</h4>
+        <p>We visit your property to evaluate the condition and identify all issues.</p>
+      </div>
+      <div class="process-step fade-up">
+        <div class="step-num">02</div>
+        <h4>Detailed Estimate</h4>
+        <p>Clear, itemized quote with no pressure and no hidden fees.</p>
+      </div>
+      <div class="process-step fade-up">
+        <div class="step-num">03</div>
+        <h4>Professional Repair</h4>
+        <p>Skilled roofers arrive on time and work efficiently to fix the problem.</p>
+      </div>
+      <div class="process-step fade-up">
+        <div class="step-num">04</div>
+        <h4>Quality Inspection</h4>
+        <p>Thorough walkthrough to ensure weatherproofing and structural integrity.</p>
+      </div>
+      <div class="process-step fade-up">
+        <div class="step-num">05</div>
+        <h4>Complete Cleanup</h4>
+        <p>Full magnetic sweep — we leave your property cleaner than we found it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Service Areas -->
+<section id="areas">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-label">Where We Work</span>
+      <h2 class="section-title">Serving All of Pittsburgh & Allegheny County</h2>
+      <p class="section-sub">Our trucks are always nearby. We cover the city and all surrounding suburbs.</p>
+    </div>
+    <div class="areas-grid fade-up">
+      <div class="area-tag">Shadyside</div>
+      <div class="area-tag">Squirrel Hill</div>
+      <div class="area-tag">Mt. Washington</div>
+      <div class="area-tag">South Side</div>
+      <div class="area-tag">Oakland</div>
+      <div class="area-tag">Lawrenceville</div>
+      <div class="area-tag">North Side</div>
+      <div class="area-tag">Mt. Lebanon</div>
+      <div class="area-tag">Bethel Park</div>
+      <div class="area-tag">Bridgeville</div>
+      <div class="area-tag">Upper St. Clair</div>
+      <div class="area-tag">Cranberry Twp.</div>
+      <div class="area-tag">Ross Township</div>
+      <div class="area-tag">Monroeville</div>
+      <div class="area-tag">Penn Hills</div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">Customer Reviews</span>
+      <h2 class="section-title">What Pittsburgh Homeowners Say</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Major leak during a storm — they were at my house within hours, tarped the roof immediately, and returned the next day to complete the permanent repair. Absolutely outstanding."</p>
+        <div class="review-author">
+          <div class="review-avatar">JM</div>
+          <div>
+            <div class="review-name">John M.</div>
+            <div class="review-loc">Shadyside, Pittsburgh</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Transparent pricing and excellent workmanship repairing our storm damage. Very honest and trustworthy — I was impressed with how thorough they were."</p>
+        <div class="review-author">
+          <div class="review-avatar">ST</div>
+          <div>
+            <div class="review-name">Sarah T.</div>
+            <div class="review-loc">Mount Washington, Pittsburgh</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Used them twice now. Their team is knowledgeable, respectful of your property, and delivers quality work every single time. Won't call anyone else."</p>
+        <div class="review-author">
+          <div class="review-avatar">MR</div>
+          <div>
+            <div class="review-name">Mike R.</div>
+            <div class="review-loc">Squirrel Hill, Pittsburgh</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">Got Questions?</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list fade-up">
+      <div class="faq-item">
+        <button class="faq-q">How much does roof repair cost in Pittsburgh? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">Costs vary depending on the type and extent of damage, roofing material, and accessibility. Minor repairs typically range from $150–$600, while more extensive work can be $1,000–$3,000+. We always provide a free, detailed estimate before any work begins.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How long does a roof repair take? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">Most standard repairs are completed in a single day. More extensive damage or full replacements may take 2–3 days. We provide a timeline with every estimate so you know exactly what to expect.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do you offer emergency roof repair services? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">Yes — we provide 24/7 emergency roof repair throughout Pittsburgh and Allegheny County. We can typically have a crew on-site within hours of your call to stop active leaks and prevent further damage.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Will my insurance cover roof repair? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">Many homeowner insurance policies cover storm damage, falling debris, and other sudden events. We assist with documentation and can work directly with your insurance adjuster to make the claims process easier.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do you offer free estimates? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">Absolutely. We offer free, no-obligation inspections and estimates for all Pittsburgh-area homeowners. We can typically schedule an inspection within 48 hours of your request.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<div class="cta-section">
+  <div class="container">
+    <h2>Ready to Fix Your Roof?</h2>
+    <p>Don't let roof damage compromise your home. Contact Pittsburgh's trusted roofers today.</p>
+    <a href="tel:4125550100" class="cta-phone">(412) 555-0100</a>
+    <a href="#contact" class="btn-gold" style="font-size:17px;padding:18px 40px;">Get My Free Estimate →</a>
+    <div class="cta-badges">
+      <div class="cta-badge"><strong>Free Estimates</strong>No obligation, 48hr scheduling</div>
+      <div class="cta-badge"><strong>No Hidden Fees</strong>Transparent, upfront pricing</div>
+      <div class="cta-badge"><strong>Licensed & Insured</strong>Peace of mind guaranteed</div>
+      <div class="cta-badge"><strong>1-Year Warranty</strong>On all workmanship</div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="footer-logo">THE ROOF REPAIR <span>PITTSBURGH</span></a>
+        <p class="footer-desc">Professional, Reliable, Affordable. Pittsburgh's trusted roofing experts serving homeowners across Allegheny County since 1999.</p>
+        <div class="footer-contact">
+          <a href="https://maps.google.com" target="_blank">📍 105 Market St #300, Pittsburgh, PA 15222</a>
+          <a href="tel:4125550100">📞 (412) 555-0100</a>
+          <a href="mailto:info@thepittsburghroofrepair.com">✉️ info@thepittsburghroofrepair.com</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul class="footer-links">
+          <li><a href="#">Residential Roof Repair</a></li>
+          <li><a href="#">Emergency Repair</a></li>
+          <li><a href="#">Roof Inspection</a></li>
+          <li><a href="#">Roof Replacement</a></li>
+          <li><a href="#">Leak Repair</a></li>
+          <li><a href="#">Commercial Roofing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Roofing Types</h4>
+        <ul class="footer-links">
+          <li><a href="#">Shingle Repair</a></li>
+          <li><a href="#">Metal Roofing</a></li>
+          <li><a href="#">Flat Roof Repair</a></li>
+          <li><a href="#">Slate Roof Repair</a></li>
+          <li><a href="#">Tile Roof Repair</a></li>
+          <li><a href="#">Storm Damage</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Business Hours</h4>
+        <div class="footer-hours">
+          <p>Mon – Fri: 7:00 AM – 7:00 PM</p>
+          <p>Saturday: 8:00 AM – 2:00 PM</p>
+          <p>Sunday: Closed</p>
+          <div class="emergency-note">🚨 24/7 Emergency Service</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 The Roof Repair Pittsburgh. All rights reserved. Licensed & Insured in PA.</p>
+      <div style="display:flex;gap:20px;flex-wrap:wrap;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Phone Button -->
+<a href="tel:4125550100" class="float-phone" title="Call Us Now">📞</a>
+
+<script>
+  // Scroll animation
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Form submit
+  document.querySelector('.form-submit').addEventListener('click', () => {
+    alert('Thanks! We\'ll call you within 2 hours to schedule your free estimate.');
+  });
+</script>
+</body>
+</html>
